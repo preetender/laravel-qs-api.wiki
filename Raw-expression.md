@@ -33,6 +33,6 @@ Usando o mesmo exemplo acima, com expressão na sintaxe:
 
 `GET /users?whereRaw[price > IF(state = "TX", ?, 100)]=[200]`
 
-**Observações: O uso de `__` é para separar os argumentos ele é opcional, o uso de espaços pode ser considerado. Considere manter coerência em suas consultas, pois cada expressão é executada de acordo com a sua ordem.**
+Observações: O uso de **__** é para separar os argumentos ele é opcional, o uso de espaços pode ser considerado. Considere manter coerência em suas consultas, pois cada expressão é executada de acordo com a sua ordem.
 
-**Nota: para a proxima versão será implementado: orWhereRaw e orHavingRaw.**
+Nota: para a próxima versão será implementado: **orWhereRaw** e **orHavingRaw**.
