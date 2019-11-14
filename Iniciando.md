@@ -1,9 +1,9 @@
-Welcome to the laravel-qs-api wiki!
+Realize consultas via URL em sua aplicação laravel.
 
-# Instalação
+### Instalação
 
 > composer require preetender/laravel-qs-api
 
-# Configuração
+### Configuração
 
 Não requer ajustes e configurações.
